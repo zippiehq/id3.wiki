@@ -1,6 +1,6 @@
 = Zippie ID3 =
 
-tl;dr: a network for having people generate a deterministic value based on a blinded identifier from an authentication provider (assumed to be a oracle); which after de-blinding can be turned into a private key
+tl;dr: a network for having people generate a deterministic value based on a user-blinded identifier from an authentication provider (assumed to be a oracle); which after de-blinding can be turned into a private key
 
 The network nodes are always a set of 16 where 10 out of 16 nodes are expected to be honest.
 
