@@ -5,4 +5,4 @@ The network nodes are always a set of 16 where 10 out of 16 nodes are expected t
 
 The network nodes DKG together a secret key and they don't collectively have the key, but signatures by key shares beyond threshold when added up add up to a message signed by the secret key
 
-The network nodes are changed 1 at a time per week at random, based on a drand random beacon and the network re-shares the secret 
+The network nodes are changed 3 at a time per week at random, based on a drand random beacon and the network re-shares the secret 
