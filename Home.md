@@ -13,4 +13,4 @@ The network nodes are changed 3 at a time per week at random, based on a drand r
 
 The process also elects 16 watchers who are expected to report back network node availability and integrity
 
-
+The watchers are obligated to submit a recent random beacon signed by a node's key on a regular basis
