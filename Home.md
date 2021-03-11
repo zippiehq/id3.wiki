@@ -6,9 +6,10 @@ The network nodes are always a set of 16 where 10 out of 16 nodes are expected t
 
 The network nodes DKG together a secret key and they don't collectively have the key, but signatures by key shares beyond threshold of 10 when added up add up to a message signed by the secret key
 
-DKG process:
+The network group is decided through a member list & ChainLink VRF beacon is used to pick initial member list at random from stakers
 
-- Each member publishes a secp256k1 public key to chain (or referred to in published IPFS hash)
+DKG process:
+- Each member has already published a secp256k1 public key to chain (or referred to in published IPFS hash)
 - Generates verification vectors (public) and secret key contribution (not public) encrypted against each members (incl. themselves)'s public key and publishes it into IPFS and CID into blockchain
 - Each member verifies the contribution share sent to it and stores it
 - Each member adds all received secret key contributions to get a single key share for the group
