@@ -6,6 +6,16 @@ The network nodes are always a set of 16 where 10 out of 16 nodes are expected t
 
 The network nodes DKG together a secret key and they don't collectively have the key, but signatures by key shares beyond threshold of 10 when added up add up to a message signed by the secret key
 
+DKG process:
+
+- Each member publishes a secp256k1 public key to chain (or referred to in published IPFS hash)
+- Generates verification vectors (public) and secret key contribution (not public) encrypted against each members (incl. themselves)'s public key and publishes it into IPFS and CID into blockchain
+- Each member verifies the contribution share sent to it and stores it
+- Each member adds all received secret key contributions to get a single key share for the group
+- Anyone can now add together the verification vectors and get the public key of the group
+- The whole group now signs the public key of the group and it should be possible to verify those
+
+
 On-chain (through Cartesi)
 ==========================
 
