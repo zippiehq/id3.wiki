@@ -10,7 +10,7 @@ The network group is decided through a member list & ChainLink VRF beacon is use
 
 DKG process:
 - Each member has already published a secp256k1 public key to chain (or referred to in published IPFS hash)
-- Generates verification vectors (public) and secret key contribution (not public) encrypted against each members (incl. themselves)'s public key and publishes it into IPFS and CID into blockchain
+- Generates verification vectors (public) and secret key contribution (not public) encrypted w/ ECIES against each members (incl. themselves)'s public key and publishes it into IPFS and CID into blockchain
 - Each member verifies the contribution share sent to it and stores it
 - Each member adds all received secret key contributions to get a single key share for the group
 - Anyone can now add together the verification vectors and get the public key of the group
