@@ -20,7 +20,7 @@ DKG process:
 On-chain (through Cartesi)
 ==========================
 
-A round-always-increasing drand random beacon is used for randomness
+A round-always-increasing random beacon is used for randomness
 
 The network nodes are changed 3 at a time per week, removed and picked at random where the new set of nodes will DKG re-share the previous shared private key (requiring at least threshold nodes to agree). These nodes are required to have active ZIPT stake of YY for at least a month.
 
