@@ -9,15 +9,16 @@ The network nodes DKG together a secret key and they don't collectively have the
 The network group is decided through a member list & ChainLink VRF beacon is used to pick initial member list at random from stakers
 
 DKG process:
-- Each member has to provide secp256k1 public key to chain in order to be consider (XXX + stake)
+- Each member has to provide secp256k1 public key to chain in order to be consider (XXX + stake) and API endpoint
 - First 16 members are selected by first random value
 - Each member sees the notification of a new random value
 - Evaluates if their slot was selected for addition or removal to seed based on random value
-- Generates verification vectors (public) and secret key contribution, encrypted w/ ECIES towards each member's public key and publishes both into IPFS CID
-- When entire group has published, members contribution share and stores it and merges it together to get a single key share for group
+- Generates verification vectors (public) and secret key contribution, encrypted w/ ECIES towards each member's public key and contacts their API endpoint with it; accepted by node if indeed it's signed by public key of chosen
+- When entire group has published to members their contribution share and stores it and merges it together to get a single key share for group
 - When entire group has published, all verification vectors are added up to get the public key of the group
 - Each member publishes random value signed with their individual key
 - To certify the DKG all combinations of m out of n of signatures should work and previous members can remove themselves
+- 7 watchers are elected from set of long-term stakers through VRF who vote on validator performance
 
 On-chain (through Cartesi)
 ==========================
