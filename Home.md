@@ -10,8 +10,12 @@ The network group is decided through a member list & ChainLink VRF beacon is use
 
 Process:
 - Each candidate has to provide a secp256k1 public key to chain and API endpoint in order to be able to stake and participate as a node
-- Before each epoch, each candidate has to provide a stake and this serves to help 
-
+- Before each epoch, each candidate has to provide a stake and this serves to help increase your chances of being picked
+- After each new seed, everyone can check the new proposed committee by asking the smart contract
+- Generates verification vectors and secret key contribution, encrypted w/ ECIES towards each member's public key and contacts their API endpoint with it; the verification vectors signed by the individual nodes available from any nodes
+- The new committee then votes who has passed the criteria of a successful DKG; if there are those that have their deposit slashed and a new random seed is made, based on the previous committee before change. The new committee is then recorded.
+- The procedure then repeats after 
+ 
 -- 
 
 DKG process:
