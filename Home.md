@@ -8,6 +8,12 @@ The network nodes DKG together a secret key and they don't collectively have the
 
 The network group is decided through a member list & ChainLink VRF beacon is used to pick initial member list at random from stakers
 
+Process:
+- Each candidate has to provide a secp256k1 public key to chain and API endpoint in order to be able to stake and participate as a node
+- Before each epoch, each candidate has to provide a stake and this serves to help 
+
+-- 
+
 DKG process:
 - Each member has to provide secp256k1 public key to chain in order to be consider (XXX + stake) and API endpoint
 - First 16 members are selected by first random value
